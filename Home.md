@@ -6,19 +6,23 @@ The project aims to develop hands-on skills in server security and administratio
 
 ## ⭕ Project language && Norms
 
-The Born2beroot project, developed in accordance with the guidelines established by the Subject document, focuses on hands-on learning in cybersecurity.  
-Utilizing languages such as Shell Scripting for server configuration tasks and potentially languages like C or Python for auxiliary scripts.
+The Born2beroot project adopts languages such as Shell Scripting for server configuration tasks, and potentially languages such as C or Python for auxiliary scripts.  
 
 ## ⚠️ Pre-requisites
 
 In order to implement the project, it is essential to have 
 solid knowledge of the following subjects:
-* Operating Systems (Linux)
+* Virtual Machine (Virtual Box) 
+* Operating Systems (Debian or Rocky)
 * Network Security (Firewalls, SSH)
 * Scripting and Automation (Shell scripting)
 * Networking Knowledge (TCP/IP, routing)
-* System Monitoring (Nagios, Zabbix)
-* Vulnerability Management (DoS attacks, SQL injection)
-* Basic Programming Skills (C, Python) 
+* System Monitoring 
+* Vulnerability Management 
+* Basic Programming Skills  
 
    [*Next* ⏭️](https://github.com/pin3dev/42_Born2BeRoot/wiki/Problem)  
+<!--
+[Subject](https://github.com/pin3dev/42_Born2BeRoot/blob/0a78f1cf61af17f5edeb256ba07d048b34109195/Born2BeRoot_subject.en.pdf)
+https://wiki.debian.org/SystemMonitoring
+--->
