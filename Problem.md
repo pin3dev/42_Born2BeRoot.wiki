@@ -13,7 +13,7 @@ Born2BeRoot construction parameters and objectives are as follows:
 8. Configure a strong password policy for sudo and non-adm users.  
 9. Create and configure new users and user groups.  
 10. Connect virtual machine with physical machine via SSH.  
-11. Design monitoring.sh system monitoring script (Bash Script).  
+11. Design `monitoring.sh` system monitoring script (Bash Script).  
 12. Configure script execution automation (Crontab).   
 13. Answer theoretical questions about the entire configuration.  
 14. Reconfigure some points during assessment.  
