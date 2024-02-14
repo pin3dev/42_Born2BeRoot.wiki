@@ -1,3 +1,4 @@
+# ⛔⛔⛔WIKI IN PROGRESS⛔⛔⛔
 ## 🔖 Introduction
  
 The Born2beroot project is a cybersecurity challenge that involves configuring a Linux server with strict security measures.  
