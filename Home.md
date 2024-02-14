@@ -15,11 +15,11 @@ solid knowledge of the following subjects:
 * Virtual Machine (Virtual Box) 
 * Operating Systems (Debian or Rocky)
 * Network Security (Firewalls, SSH)
-* Scripting and Automation (Shell scripting)
+* Scripting and Automation (Shell scripting, Cron)
 * Networking Knowledge (TCP/IP, routing)
-* System Monitoring 
-* Vulnerability Management 
-* Basic Programming Skills  
+* System Monitoring (Procfs file system access...)
+* Vulnerability Management (Log Monitoring, PAM and Sudoers file)
+* Basic Programming Skills.  
 
    [*Next* ⏭️](https://github.com/pin3dev/42_Born2BeRoot/wiki/Problem)  
 <!--
