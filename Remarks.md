@@ -31,6 +31,7 @@
 
 ## Monitoring
 
+> 🚨 Note The script should be run every 10 minutes from the time the machine boots up.  
 > ℹ️ The monitoring script should display the following data about the system:  
 
 | Line | Content | Format | Example |
