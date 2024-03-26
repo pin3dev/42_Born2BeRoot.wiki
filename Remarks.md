@@ -7,7 +7,7 @@
 > 🚨 The **_Mandatory Access Control framework_** (`SELinux/AppArmor`) must be active when starting the machine.  
 > 🚨 The _**SSH**_ service can only run on `port 4242`.  
 > 🚨 The access to the _**root user**_ should _**not be possible**_ via the SSH.  
-> 🚨 The firewall (`Farewalld/UFW`) must be active when you boot up the machine.  
+> 🚨 The firewall (`Firewall/UFW`) must be active when you boot up the machine.  
 > 🚨 Every _**sudo user**_ action (stdin and stdout) must be written to a file in the `/var/log/sudo` directory.  
 > 🚨 The TTY mode has be enabled.  
 > 🚨 The PATH of possible executables by _**sudo**_ should be restricted to `/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin`. 
