@@ -26,8 +26,8 @@
 | Composition |must have min 10x characters | ✅ | ✅ | `_password!` |
 | Composition |must have min 1x uppercase, 1x lowercase and 1x number | ✅ | ✅ | `_P4ssw0rd!` |
 | Composition |must have min 7x different characters from previous passwords| ❌ | ✅ | changed passw: `Curr3nT-#` |
-| Composition |shouldn't have 3x consecutive identical characters| ✅ | ✅ | `P4sss_word` |
-| Composition |shouldn't have the username inside| ✅ | ✅ | `usernameP4ssw!` |
+| Composition |shouldn't have 3x consecutive identical characters| ✅ | ✅ | wrong passw: `P4sss_word` |
+| Composition |shouldn't have the username inside| ✅ | ✅ | wrong passw: `usernameP4ssw!` |
 
 ## Monitoring
 
